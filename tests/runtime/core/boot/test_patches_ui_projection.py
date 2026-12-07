@@ -10,7 +10,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from test_aspect import LIBM, ROOT, function
+from test_patches_aspect import LIBM, ROOT, function
 
 sys.path.insert(0, str(ROOT / "recomp"))
 import patches  # noqa: E402
